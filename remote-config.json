@@ -9,16 +9,16 @@
                 },
     "maintenance":  {
                         "enabled":  false,
-                        "title":  "Mantenimiento en Curso",
-                        "message":  "Estamos actualizando el juego para mejorar tu experiencia.\n\nVolveremos pronto. Gracias por tu paciencia!",
+                        "title":  "Mantenimiento del Servidor",
+                        "message":  "Estamos realizando mejoras en el servidor. Volveremos pronto.",
                         "estimatedTime":  "10 minutos"
                     },
     "version":  {
-                    "current":  "3.3.2",
-                    "minimumRequired":  "3.3.2",
-                    "downloadUrl":  "https://raw.githubusercontent.com/hugom1307/kvrcards-catalog/main/updates/patch-3.3.2.zip",
-                    "patchUrl":  "https://raw.githubusercontent.com/hugom1307/kvrcards-catalog/main/updates/patch-3.3.2.zip",
-                    "changelog":  "Correccion critica en Trades: Solucionado el error por el cual tradeando el ultimo objeto de un tipo no se descontaba y quedaba 1 infinito.",
+                    "current":  "3.3.3",
+                    "minimumRequired":  "3.3.3",
+                    "downloadUrl":  "https://raw.githubusercontent.com/hugom1307/kvrcards-catalog/main/updates/patch-3.3.3.zip",
+                    "patchUrl":  "https://raw.githubusercontent.com/hugom1307/kvrcards-catalog/main/updates/patch-3.3.3.zip",
+                    "changelog":  "Migracion del catalogo a Supabase con cache en servidor, carga mas rapida y soporte de eventos dinamicos.",
                     "forceUpdate":  true
                 }
 }

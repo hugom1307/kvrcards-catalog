@@ -1,6 +1,17 @@
 {
   "updates": [
     {
+      "version": "3.3.3",
+      "title": "Parche 3.3.3: Nuevo Motor de Catálogo en Supabase, Carga Más Rápida y Eventos Dinámicos",
+      "description": "Migración del catálogo y configuraciones del juego a base de datos relacional en Supabase con caché en servidor y respaldo automático en GitHub, acelerando la carga y permitiendo activar eventos y novedades al instante sin esperas.",
+      "date": "2026-12-23",
+      "improvements": [
+        "Catálogo en Supabase con Caché en Servidor: Cartas, sobres, misiones, eventos, evoluciones, rasgos, tienda y códigos ahora se sirven desde el servidor con caché optimizada y respaldo automático a GitHub.",
+        "Eliminación de errores de límite de tasa (429): Reducción drástica de peticiones externas repetidas al arrancar y navegar entre pantallas.",
+        "Soporte de Eventos Dinámicos: Activación y programación instantánea de mini-eventos y eventos especiales desde el servidor sin necesidad de esperar parches."
+      ]
+    },
+    {
       "version": "3.3.2",
       "title": "Parche 3.3.2: Corrección Crítica en Trades (Descuento de Objetos al llegar a 0)",
       "description": "Corrección de persistencia y sincronización en intercambios de objetos (items) y peluches (plushies). Al tradear la última unidad (cantidad 1), el objeto se descuenta correctamente a 0 unidades y se elimina del inventario de forma inmediata y definitiva sin duplicarse ni resucitar en memoria o disco.",
